@@ -12,4 +12,10 @@
 
 `dotnet tool install retypeapp --global`
 
-`retype watch`
+3. Update retype with dotnet
+
+Update to the latest release of Retype using on of the following commands for the package manager that you initially installed Retype with.
+
+`dotnet tool update retypeapp --global`
+
+
